@@ -10,4 +10,4 @@ En la primera reunión hemos decidido los roles de los participantes.
   -El control de actas lo llevara Alejandro Rodriguez Saludador.  
   -El coordinador del equipo ,elegido mediante votación, es Pablo Jimenez Parada.  
   
-##Reconocimiento De Errores##
+**Reconocimiento De Errores**
