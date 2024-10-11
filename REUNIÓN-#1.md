@@ -1,6 +1,6 @@
 
 La reunión se llevó acabo el dia 8/10/2024 mediante video llamada de Teams.  
-La reunión duró 1h y 30min.  
+La reunión duró 1h y 30min. *Hora Inicio: 11:30. Hora Fin: 13:00*
 
 
 
