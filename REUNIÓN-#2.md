@@ -11,3 +11,5 @@ Se estableció común acuerdo cuando y cuánto durará la especialización en "G
 **Próximas reuniones**
 
 Establecimos además, una reunión el día 13/10/2024 mediante Microsoft Teams. En esta reunión los especialistas en "GIT" explicarán a los demás el funcionamiento de dicha herramienta.
+
+[Actas de reuniones](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Actas)
