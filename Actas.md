@@ -12,7 +12,7 @@ En la primera reunión hemos decidido los roles de los participantes.
 -El control de actas lo llevara Alejandro Rodriguez Saludador.
 -El coordinador del equipo, elegido mediante votación, es Pablo Jimenez Parada.
 
-RECONOCIMIENTO DE ERRORES
+**RECONOCIMIENTO DE ERRORES**
 
 En la clase del 10/10, nos hemos dado cuenta de que nos faltan varias cosas de las que tendríamos que tener decididas para esta clase. Tendríamos que haber decidido el día y hora para la siguiente reunión y el trabajo que cada uno tiene que hacer antes de la siguiente reunión. Además, tenemos que organizar cuando va a hacer cada miembro del grupo los commits necesarios para su tarea asignada. Por último, tenemos que leer el enunciado y encontrar los requitos del proyecto, para así en la próxima reunión decidir cuales vamos a desarrollar.
 
@@ -26,43 +26,43 @@ Hemos decidido realizar cambios en los roles de los participantes por convenienc
 
 # REUNIÓN #2
 
-Horario de la reunión
+**Horario de la reunión**
 
 La reunión se llevó acabo el dia 11/10/2024 mediante quedada presencial. La reunión duró 1h y 30min. Hora Inicio: 11:30. Hora Fin: 13:00
 
-Desarrollo de la reunión
+**Desarrollo de la reunión**
 
 En esta reunión determinamos entre todos los miembros del grupo los requisitos del proyecto y redactamos un "Documento de especificación de requisitos". Se estableció común acuerdo cuando y cuánto durará la especialización en "GIT" y "Maven" de los encargados respectivos.
 
-Próximas reuniones
+**Próximas reuniones**
 
 Establecimos además, una reunión el día 13/10/2024 mediante Microsoft Teams. En esta reunión los especialistas en "GIT" y "Maven" explicarán a los demás el funcionamiento de dicha herramienta.
 
-Reconocimiento de errores
+**Reconocimiento de errores**
 
 
 # REUNIÓN #3
 
-Horario de la reunión
+**Horario de la reunión**
 
 La reunión se llevó acabo el dia 14/10/2024 mediante Microsoft Teams. La reunión duró 1h y 30min. Hora Inicio: 18:00. Hora Fin: 19:30
 
-Desarrollo de la reunión
+**Desarrollo de la reunión**
 
 En esta reunión los expertos en GIT nos mostraron la forma de usar esta herramienta y los especialistas de Maven deberían haber enseñado su uso al equipo pero dado que los expertos no estaban preparados correctamente, hemos pospuesto esto y nos encargamos de hacer la tabla de horario y planificación por casos de uso.
 
-Próximas reuniones
+**Próximas reuniones**
 
 Establecimos además, una reunión el día 31/10/2024 de manera presencial. En esta reunión los especialistas en "Maven" nos explicarán a los demás el funcionamiento de dicha herramienta.
 
-Reconocimiento de errores
+**Reconocimiento de errores**
 
 Debemos asegurarnos de trabajar día a día y no atrasar niMaven deberían haber enseñado su uso al equipo pero dado que los expertos no estaban preparados correctamente, hemos pospuesto esto y nos encargamos de hacer la tabla de horario y planificación por casos de uso.
 
-Próximas reuniones
+**Próximas reuniones**
 
 Establecimos además, una reunión el día 31/10/2024 de manera presencial. En esta reunión los especialistas en "Maven" nos explicarán a los demás el funcionamiento de dicha herramienta.
 
-Reconocimiento de errores
+**Reconocimiento de errores**
 
 Debemos asegurarnos de trabajar día a día y no atrasar ninguna de las tareas que cada desarrollador tenemos encomendadas
