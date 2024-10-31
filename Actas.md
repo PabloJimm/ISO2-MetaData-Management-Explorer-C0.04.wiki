@@ -9,10 +9,10 @@ La reunión duró 1h y 30min. Hora Inicio: 11:30. Hora Fin: 13:00
 
 En la primera reunión hemos decidido los roles de los participantes.
 
--Los encargados de git son: Alejandro Muñoz Gonzalez y Daniel Sanchez Rodriguez.
--Los encargados de Maven son: George Felician Soldubanu y Jun Hao Lin.
--El control de actas lo llevara Alejandro Rodriguez Saludador.
--El coordinador del equipo, elegido mediante votación, es Pablo Jimenez Parada.
+* Los encargados de git son: Alejandro Muñoz Gonzalez y Daniel Sanchez Rodriguez.
+* Los encargados de Maven son: [George Felician Soldubanu](https://www.linkedin.com/in/georgefsol/) y Jun Hao Lin.
+* El control de actas lo llevara Alejandro Rodriguez Saludador.
+* El coordinador del equipo, elegido mediante votación, es Pablo Jimenez Parada.
 
 **RECONOCIMIENTO DE ERRORES**
 
@@ -20,10 +20,10 @@ En la clase del 10/10, nos hemos dado cuenta de que nos faltan varias cosas de l
 
 Hemos decidido realizar cambios en los roles de los participantes por conveniencia:
 
--Los encargados de git son: Alejandro Muñoz Gonzalez y Daniel Sanchez Rodriguez.
--Los encargados de Maven son: Alejandro Rodríguez Saludador y Jun Hao Lin.
--El control de actas lo llevará a cabo [George Felician Soldubanu](https://www.linkedin.com/in/georgefsol/).
--El coordinador del equipo, elegido mediante votación, es Pablo Jimenez Parada.
+* Los encargados de git son: Alejandro Muñoz Gonzalez y Daniel Sanchez Rodriguez.
+* Los encargados de Maven son: Alejandro Rodríguez Saludador y Jun Hao Lin.
+* El control de actas lo llevará a cabo [George Felician Soldubanu](https://www.linkedin.com/in/georgefsol/).
+* El coordinador del equipo, elegido mediante votación, es Pablo Jimenez Parada.
 
 
 # REUNIÓN #2
