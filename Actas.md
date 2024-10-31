@@ -1,6 +1,6 @@
 En este lugar se documentarán las actas de las reuniones llevadas a cabo
 
-# REUNIÓN 1#
+# REUNIÓN #1
 
 La reunión se llevó acabo el dia 8/10/2024 mediante video llamada de Teams.
 La reunión duró 1h y 30min. Hora Inicio: 11:30. Hora Fin: 13:00
