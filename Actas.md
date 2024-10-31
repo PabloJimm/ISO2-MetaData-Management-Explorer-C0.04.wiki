@@ -1,3 +1,5 @@
+
+***
 En este lugar se documentarán las actas de las reuniones llevadas a cabo
 
 # REUNIÓN #1
@@ -49,15 +51,7 @@ La reunión se llevó acabo el dia 14/10/2024 mediante Microsoft Teams. La reuni
 
 **Desarrollo de la reunión**
 
-En esta reunión los expertos en GIT nos mostraron la forma de usar esta herramienta y los especialistas de Maven deberían haber enseñado su uso al equipo pero dado que los expertos no estaban preparados correctamente, hemos pospuesto esto y nos encargamos de hacer la tabla de horario y planificación por casos de uso.
-
-**Próximas reuniones**
-
-Establecimos además, una reunión el día 31/10/2024 de manera presencial. En esta reunión los especialistas en "Maven" nos explicarán a los demás el funcionamiento de dicha herramienta.
-
-**Reconocimiento de errores**
-
-Debemos asegurarnos de trabajar día a día y no atrasar niMaven deberían haber enseñado su uso al equipo pero dado que los expertos no estaban preparados correctamente, hemos pospuesto esto y nos encargamos de hacer la tabla de horario y planificación por casos de uso.
+En esta reunión los expertos en "GIT" nos mostraron la forma de usar esta herramienta y los especialistas de "Maven" deberían haber enseñado su uso al equipo pero dado que los expertos no estaban preparados correctamente, hemos pospuesto esto y nos encargamos de hacer la tabla de horario y planificación por casos de uso.
 
 **Próximas reuniones**
 
