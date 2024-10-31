@@ -36,6 +36,33 @@ En esta reunión determinamos entre todos los miembros del grupo los requisitos 
 
 Próximas reuniones
 
-Establecimos además, una reunión el día 13/10/2024 mediante Microsoft Teams. En esta reunión los especialistas en "GIT" explicarán a los demás el funcionamiento de dicha herramienta.
+Establecimos además, una reunión el día 13/10/2024 mediante Microsoft Teams. En esta reunión los especialistas en "GIT" y "Maven" explicarán a los demás el funcionamiento de dicha herramienta.
 
 Reconocimiento de errores
+
+
+# REUNIÓN #3
+
+Horario de la reunión
+
+La reunión se llevó acabo el dia 14/10/2024 mediante Microsoft Teams. La reunión duró 1h y 30min. Hora Inicio: 18:00. Hora Fin: 19:30
+
+Desarrollo de la reunión
+
+En esta reunión los expertos en GIT nos mostraron la forma de usar esta herramienta y los especialistas de Maven deberían haber enseñado su uso al equipo pero dado que los expertos no estaban preparados correctamente, hemos pospuesto esto y nos encargamos de hacer la tabla de horario y planificación por casos de uso.
+
+Próximas reuniones
+
+Establecimos además, una reunión el día 31/10/2024 de manera presencial. En esta reunión los especialistas en "Maven" nos explicarán a los demás el funcionamiento de dicha herramienta.
+
+Reconocimiento de errores
+
+Debemos asegurarnos de trabajar día a día y no atrasar niMaven deberían haber enseñado su uso al equipo pero dado que los expertos no estaban preparados correctamente, hemos pospuesto esto y nos encargamos de hacer la tabla de horario y planificación por casos de uso.
+
+Próximas reuniones
+
+Establecimos además, una reunión el día 31/10/2024 de manera presencial. En esta reunión los especialistas en "Maven" nos explicarán a los demás el funcionamiento de dicha herramienta.
+
+Reconocimiento de errores
+
+Debemos asegurarnos de trabajar día a día y no atrasar ninguna de las tareas que cada desarrollador tenemos encomendadas
