@@ -1,5 +1,24 @@
 En este lugar se documentarán las actas de las reuniones llevadas a cabo
 
-[Reunión #1](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/REUNI%C3%93N-%231)
+# REUNIÓN 1#
 
-[Reunión #2](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/REUNI%C3%93N-%232)
+La reunión se llevó acabo el dia 8/10/2024 mediante video llamada de Teams.
+La reunión duró 1h y 30min. Hora Inicio: 11:30. Hora Fin: 13:00
+
+En la primera reunión hemos decidido los roles de los participantes.
+
+-Los encargados de git son: Alejandro Muñoz Gonzalez y Daniel Sanchez Rodriguez.
+-Los encargados de Maven son: George Felician Soldubanu y Jun Hao Lin.
+-El control de actas lo llevara Alejandro Rodriguez Saludador.
+-El coordinador del equipo, elegido mediante votación, es Pablo Jimenez Parada.
+
+RECONOCIMIENTO DE ERRORES
+
+En la clase del 10/10, nos hemos dado cuenta de que nos faltan varias cosas de las que tendríamos que tener decididas para esta clase. Tendríamos que haber decidido el día y hora para la siguiente reunión y el trabajo que cada uno tiene que hacer antes de la siguiente reunión. Además, tenemos que organizar cuando va a hacer cada miembro del grupo los commits necesarios para su tarea asignada. Por último, tenemos que leer el enunciado y encontrar los requitos del proyecto, para así en la próxima reunión decidir cuales vamos a desarrollar.
+
+Hemos decidido realizar cambios en los roles de los participantes por conveniencia:
+
+-Los encargados de git son: Alejandro Muñoz Gonzalez y Daniel Sanchez Rodriguez.
+-Los encargados de Maven son: Alejandro Rodríguez Saludador y Jun Hao Lin.
+-El control de actas lo llevará a cabo [George Felician Soldubanu](https://www.linkedin.com/in/georgefsol/).
+-El coordinador del equipo, elegido mediante votación, es Pablo Jimenez Parada.
