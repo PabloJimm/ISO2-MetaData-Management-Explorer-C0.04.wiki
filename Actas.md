@@ -26,6 +26,7 @@ Hemos decidido realizar cambios en los roles de los participantes por convenienc
 * El coordinador del equipo, elegido mediante votación, es Pablo Jimenez Parada.
 
 
+
 # REUNIÓN #2
 
 **Horario de la reunión**
@@ -41,6 +42,7 @@ En esta reunión determinamos entre todos los miembros del grupo los requisitos 
 Establecimos además, una reunión el día 13/10/2024 mediante Microsoft Teams. En esta reunión los especialistas en "GIT" y "Maven" explicarán a los demás el funcionamiento de dicha herramienta.
 
 **Reconocimiento de errores**
+
 
 
 # REUNIÓN #3
@@ -60,3 +62,43 @@ Establecimos además, una reunión el día 31/10/2024 de manera presencial. En e
 **Reconocimiento de errores**
 
 Debemos asegurarnos de trabajar día a día y no atrasar ninguna de las tareas que cada desarrollador tenemos encomendadas
+
+
+# REUNIÓN #4
+
+**Horario de la reunión**
+
+La reunión se llevó acabo el dia 07/11/2024 mediante Microsof Teams. La reunión duró 2h. Hora Inicio: 11:30. Hora Fin: 13:00
+
+**Desarrollo de la reunión**
+
+En esta reunión realizamos una actualización del diagrama de casos de uso que habíamos creado e hicimos la planificación, posponiendo así la explicación de Maven
+
+**Próximas reuniones**
+
+Establecimos además, una reunión el día 07/10/2024 mediante Microsoft Teams. En esta reunión los especialistas en "Maven" nos explicarán a los demás el funcionamiento de dicha herramienta.
+
+**Reconocimiento de errores**
+
+
+
+# REUNIÓN #5
+
+**Horario de la reunión**
+
+La reunión se llevó acabo el dia 31/10/2024 de forma presencial. La reunión duró 1h y 30min. Hora Inicio: 11:30. Hora Fin: 13:00
+
+**Desarrollo de la reunión**
+
+En esta reunión los expertos de Maven nos explicaron y mostraron al resto del equipo todos los pasos para la instalación del software "Apache Maven".
+Desarrollamos además el versionado del proyecto
+
+**Próximas reuniones**
+
+Hemos establecido una reunión la siguiente semana sin haber determinado un día y una hora para esta.
+
+**Reconocimiento de errores**
+
+
+
+
