@@ -91,7 +91,7 @@ La reunión se llevó acabo el dia 31/10/2024 de forma presencial. La reunión d
 **Desarrollo de la reunión**
 
 En esta reunión los expertos de Maven nos explicaron y mostraron al resto del equipo todos los pasos para la instalación del software "Apache Maven".
-Desarrollamos además el versionado del proyecto
+Desarrollamos además el [versionado](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Versionado-del-proyecto)del proyecto
 
 **Próximas reuniones**
 
