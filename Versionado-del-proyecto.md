@@ -1,1 +1,14 @@
-![versionado v1 0](https://github.com/user-attachments/assets/52a2df29-cbe4-4e26-96c5-2d45fd9e5030)
+| MES | SEMANA | LUN | MAR | MIER | JUE | VIER | Versión      | Fecha       | Descripción                             |
+|-----|--------|-----|-----|------|-----|------|--------------|-------------|-----------------------------------------|
+| 11  | 1      | 4   | 5   | 6    | 7   | 8    | Inicio       | 1/11/2024   | Empieza GF1                             |
+| 11  | 2      | 11  | 12  | 13   | 14  | 15   | V0.1.0       | 11/11/2024  | Fin de GF1, Inicio de GF2               |
+| 11  | 3      | 18  | 19  | 20   | 21  | 22   | V0.2.0       | 19/11/2024  | Fin de GF2, Inicio de GF3               |
+| 11  | 4      | 25  | 26  | 27   | 28  | 29   | Alpha V1.0.0 | 27/11/2024  | Fin de GF3, Inicio de GF4 - Pull Request Main |
+| 12  | 5      | 2   | 3   | 4    | 5   | 6    | V1.1.0       | 04/12/2024  | Fin de GF4, Inicio de GF5               |
+| 12  | 6      | 9   | 10  | 11   | 12  | 13   | V1.2.0       | 11/12/2024  | Fin de GF5, Inicio de GF6               |
+| 12  | 7      | 16  | 17  | 18   | 19  | 20   | Beta V2.0.0  | 16/12/2024  | Fin de GF6, Inicio de GF7 - Pull Request Main |
+| 12  | 8      | 23  | 24  | 25   | 26  | 27   | V2.1.0       | 26/12/2024  | Fin de GF7, Inicio de GF8               |
+| 12  | 9      | 30  | 31  |      |     |      | V2.2.0       | 30/12/2024  | Fin de GF8, Inicio de GF9               |
+| 12  | 9      |     |     |      | 2   | 3    | Final V3.0.0 | 2/01/2025   | Fin de GF9                              |
+| 1   | 10     | 6   | 7   | 8    | 9   | 10   |              |             |                                         |
+| 1   | 11     | 13  | 14  | 15   | 16  | 17   |              |             |                                         |
