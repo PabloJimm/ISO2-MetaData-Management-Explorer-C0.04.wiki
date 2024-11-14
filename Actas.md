@@ -100,5 +100,22 @@ Hemos establecido una reunión la siguiente semana sin haber determinado un día
 **Reconocimiento de errores**
 
 
+# REUNIÓN #6
+
+**Horario de la reunión**
+
+La reunión se llevó acabo el dia 31/10/2024 de forma telemática por Microsof Teams. La reunión duró 1h. Hora Inicio: 13:00. Hora Fin: 14:00
+
+**Desarrollo de la reunión**
+
+En esta reunión se asignó a cada miembro del grupo una tarea del proyecto a completar.
+
+**Próximas reuniones**
+
+Hemos establecido una reunión la siguiente semana sin haber determinado un día y una hora para esta.
+
+**Reconocimiento de errores**
+
+Dado que hemos hecho un diagrama que no corresponde a una aplicación cliente servidor debemos cambiar ese diagrama para enfocarlo de tal forma. De igual modo tenemos que configurar el proyecto y subproyectos en Maven para poder realizar todos los cambios y commits desde el propio IDE
 
 
