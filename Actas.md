@@ -104,7 +104,7 @@ Hemos establecido una reunión la siguiente semana sin haber determinado un día
 
 **Horario de la reunión**
 
-La reunión se llevó acabo el dia 31/10/2024 de forma telemática por Microsof Teams. La reunión duró 1h. Hora Inicio: 13:00. Hora Fin: 14:00
+La reunión se llevó acabo el dia 14/11/2024 de forma telemática por Microsof Teams. La reunión duró 1h. Hora Inicio: 13:00. Hora Fin: 14:00
 
 **Desarrollo de la reunión**
 
