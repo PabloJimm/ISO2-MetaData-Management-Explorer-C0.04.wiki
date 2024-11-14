@@ -108,7 +108,14 @@ La reunión se llevó acabo el dia 31/10/2024 de forma telemática por Microsof 
 
 **Desarrollo de la reunión**
 
-En esta reunión se asignó a cada miembro del grupo una tarea del proyecto a completar.
+En esta reunión se asignó a cada miembro del grupo una tarea del proyecto a completar:
+
+1. Daniel -> Gestion de Releases 
+2. Jun -> Cambio de diagrama
+3. Alejandro Rodrigez -> Descripción versionado 
+4. Alejandro Muñoz -> Gestion de cambios 
+5. Pablo -> Branching GitHub 
+6. George -> Arquitectura 
 
 **Próximas reuniones**
 
