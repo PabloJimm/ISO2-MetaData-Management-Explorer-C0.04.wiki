@@ -6,8 +6,8 @@ Además también definimos que la jornada laboral seria de 8h diarios durante 5 
 Es importante indicar que tenemos un personal compuesto por 6 personas.  
 Por ultimo el inicio de desarrollo se marco el dia 4/11/2024.
 
-# Diagrama de Casos de Usos v1.2
-![381879811-6ae7d6e5-f7ea-4beb-8664-d17bd4fe9f06](https://github.com/user-attachments/assets/7de9681c-2980-4b13-b42c-78e29eae0248)
+# Diagrama de Casos de Usos v1.3
+![Diagrama Casos de Uso](https://github.com/user-attachments/assets/26c1637a-ed54-47c0-92b3-173eb90b4aeb)
 
 # Calendario v1.0
 ![Calendario ](https://github.com/user-attachments/assets/a25ed5bf-37ec-4ddd-93a0-bb95bf50ae69)  
