@@ -23,6 +23,7 @@ Realizado por Jun Hao Lin y Alejandro Rodríguez Saludador el día 17/11
 ![image](https://github.com/user-attachments/assets/cb86795a-1e6b-4e52-88f3-b89af82099f7)
 # Implementación
 Realizado por Jun Hao Lin y Alejandro Rodríguez Saludador el día 18/11
+
 Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las siguientes clases:
 
 ## Cliente
