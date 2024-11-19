@@ -11,6 +11,7 @@ El Propietario deberá poder:
 * Dar por finalizados los proyectos
 
 # Análisis
-Realizado por Pablo Jimenez Parada y George Felician Soldubanu el día 20/11.
+Realizado por Pablo Jimenez Parada y George Felician Soldubanu el día 20/11.  
 Continuamos con el uso de Diagrama de Comunicación:  
+![Diagrama de Comuniacion (Gf3)](https://github.com/user-attachments/assets/ba2c8423-9bd0-47c5-870a-71c44ca38de6)
 
