@@ -2,9 +2,11 @@ Para la primera iteración definimos la implementación del Grupo funcional "Log
 # Requisitos
 Realizado por Pablo Jimenez Parada y George Felician Soldubanu el dia 16/11.  
 
-Definimos un actor general que definimos como "User" que será el encargado de realizar el login, una vez accedido al sistema, se asignara uno de los roles: propietario, implicado, Gestor de Calidad y gestor de seguridad.  
+Definimos un actor general que definimos como "User" que será el encargado de realizar el login.  
+Una vez accedido al sistema se asignara uno de los roles: propietario, implicado, Gestor de Calidad y gestor de seguridad. Cada uno con acceso a apartados únicos de ese Rol. 
 
-Al usuario se le solicitara el correo y contraseña para validar su autentificación. 
+Al usuario se le solicitara el correo y contraseña para validar su autentificación.
+En el caso del propietario, una vez completada la primera validación (Correo y contraseña) también se le pedirá una clave Única, esto con la intención de reforzar la seguridad.
 # Análisis
 Realizado por Pablo Jimenez Parada y George Felician Soldubanu el día 16/11.  
 El diagrama realizado para el análisis es el Diagrama de Comunicación:
