@@ -11,4 +11,4 @@ Continuamos con el uso de Diagrama de Comunicación:
 * Controlador: Dos clases controlador, una para el servidor y otro para el cliente. Ambas clases actuaran en base a la IU que les solicite.
 * Entity: Esta entidad se encargar de actualizar la BBDD que contiene los Datos en base a la acción realizada.
 
-![Diagrma Comunicacion Login (GF2) ](https://github.com/user-attachments/assets/ca703ef0-ed36-4669-af14-8abc24223002)
+![Diagrma Comunicacion (GF2)](https://github.com/user-attachments/assets/e490a1b2-e109-4650-8e2b-ec4ef0bb6747)
