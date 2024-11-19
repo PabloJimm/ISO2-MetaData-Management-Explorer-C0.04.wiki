@@ -22,11 +22,11 @@ Realizado por Jun Hao Lin y Alejandro Rodríguez Saludador el día 17/11
 Realizado por Jun Hao Lin y Alejandro Rodríguez Saludador el día 18/11
 Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las siguientes clases:
 
-# Cliente
+## Cliente
 **Capa de Presentación**
 * IU_Login
 
-# Servidor
+## Servidor
 **Capa de Dominio**
 * Cliente
 * DAO_User
