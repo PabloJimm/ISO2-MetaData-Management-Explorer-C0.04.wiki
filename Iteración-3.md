@@ -10,5 +10,7 @@ El Propietario deberá poder:
 * Asignar tareas a los implicados mediante sistema ticketing
 * Dar por finalizados los proyectos
 
+# Análisis
+Realizado por Pablo Jimenez Parada y George Felician Soldubanu el día 20/11.
+Continuamos con el uso de Diagrama de Comunicación:  
 
-El diagrama realizado para el análisis es el Diagrama de Comunicación:
