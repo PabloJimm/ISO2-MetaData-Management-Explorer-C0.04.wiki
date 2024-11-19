@@ -16,13 +16,13 @@ El diagrama realizado para el análisis es el Diagrama de Comunicación:
 * Entity: Esta entidad, una vez recibida la petición de validación, accederá a la base da datos del sistema, tras esto devolvera el resultado de la validación al controlador.  
 ![Diagrma Comunicacion Login (GF1) ](https://github.com/user-attachments/assets/ec4e9bbd-b9c8-42e9-b79c-388350ba8899)
 # Diseño 
-Realizado por Jun Hao Lin y Alejandro Rodríguez Saludador el día 17/11
+Realizado por Jun Hao Lin y Alejandro Rodríguez Saludador el día 17/11.
 
 ![image](https://github.com/user-attachments/assets/29dcd79a-ed93-469a-a1b2-a6b58cbf81d5)
 ![image](https://github.com/user-attachments/assets/875454f9-0fe2-4e14-8105-a827a763ab73)
 ![image](https://github.com/user-attachments/assets/cb86795a-1e6b-4e52-88f3-b89af82099f7)
 # Implementación
-Realizado por Jun Hao Lin y Alejandro Rodríguez Saludador el día 18/11
+Realizado por Jun Hao Lin y Alejandro Rodríguez Saludador el día 18/11.
 
 Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las siguientes clases:
 
