@@ -14,6 +14,6 @@ El diagrama realizado para el análisis es el Diagrama de Comunicación:
 * Interfaz: Interfaz donde se le permitirá al actor introducir sus datos, una vez reciba por parte del controlador los resultados, los mostrara al usuario.
 * Controlador: Recibirá la petición de inicio enviada por la interfaz y actuara.
 * Entity: Esta entidad, una vez recibida la petición de validación, accederá a la base da datos del sistema, tras esto devolvera el resultado de la validación al controlador.  
+![Diagrma Comunicacion Login (GF1) ](https://github.com/user-attachments/assets/ec4e9bbd-b9c8-42e9-b79c-388350ba8899)
 
-![Diagrma Comunicacion Login (GF1) ](https://github.com/user-attachments/assets/cae64d01-c748-45be-9106-38ce7778c549)
 
