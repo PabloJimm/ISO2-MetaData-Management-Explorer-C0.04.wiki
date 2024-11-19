@@ -13,5 +13,8 @@ El Propietario deberá poder:
 # Análisis
 Realizado por Pablo Jimenez Parada y George Felician Soldubanu el día 20/11.  
 Continuamos con el uso de Diagrama de Comunicación:  
+* Interfaz: Una clase interfaz que permitirá al propietario realizar la gestión pertinente de los proyectos.
+* Controlador: Dos clases controlador, una para el servidor y otro para el cliente. Ambas clases actuaran en base a la IU que les solicite.
+* Entity: Esta entidad se encargará de actualizar las tablas BBDD que contiene los proyectos para su configuración y finalización
 ![Diagrama de Comuniacion (Gf3)](https://github.com/user-attachments/assets/ba2c8423-9bd0-47c5-870a-71c44ca38de6)
 
