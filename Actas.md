@@ -110,12 +110,12 @@ La reunión se llevó acabo el dia 14/11/2024 de forma telemática por Microsof 
 
 En esta reunión se asignó a cada miembro del grupo una tarea del proyecto a completar:
 
-1. Daniel -> Gestion de Releases 
-2. Jun -> Cambio de diagrama
-3. Alejandro Rodrigez -> Descripción versionado 
+1. Daniel Sanchez Rodriguez -> Gestion de Releases 
+2. Jun Hao Lin -> Cambio de diagrama
+3. Alejandro Rodriguez Saludador -> Descripción versionado 
 4. Alejandro Muñoz -> Gestion de cambios 
-5. Pablo -> Branching GitHub 
-6. George -> Arquitectura 
+5. Pablo Jimenez Parada -> Branching GitHub 
+6. George Felician Soldubanu -> Arquitectura 
 
 **Próximas reuniones**
 
@@ -123,6 +123,29 @@ Hemos establecido una reunión la siguiente semana sin haber determinado un día
 
 **Reconocimiento de errores**
 
-Dado que hemos hecho un diagrama que no corresponde a una aplicación cliente servidor debemos cambiar ese diagrama para enfocarlo de tal forma. De igual modo tenemos que configurar el proyecto y subproyectos en Maven para poder realizar todos los cambios y commits desde el propio IDE
+Dado que hemos hecho un diagrama que no corresponde a una aplicación cliente servidor debemos cambiar ese diagrama para enfocarlo de tal forma. De igual modo tenemos que configurar el proyecto y subproyectos en Maven para poder realizar todos los cambios y commits desde el propio IDE.
+
+# REUNIÓN #7
+
+**Horario de la reunión**
+
+La reunión se llevó acabo el dia 16/11/2024 de forma telemática por Microsof Teams. La reunión duró 1h. Hora Inicio: 10:00. Hora Fin: 10:45
+
+**Desarrollo de la reunión**
+
+En esta reunión, ya que llevabamos bastante atrasado el proyecto, establecimos los encargados de cada fase del PDU de los 3 primeros grupos funcionales.
+
+* George Felician Soldubanu y Pablo Jimenez Parada -> Requisitos y Análisis
+* Jun Hao Lin y Alejandro Rodriguez Saludador -> Cambio de diagrama
+* Alejandro Muñoz Gonzalez y Daniel Sanchez Rodriguez -> Testing
+ 
+**Próximas reuniones**
+
+Hemos establecido una reunión la siguiente semana sin haber determinado un día y una hora para esta.
+
+**Reconocimiento de errores**
+
+Tenemos que ir al día con el proyecto y e intentar no retrasarlo de ninguna manera
+
 
 
