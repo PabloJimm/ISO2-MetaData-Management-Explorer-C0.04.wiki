@@ -40,17 +40,30 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 * Servidor
 
 # Testing
+Realizado por Daniel Sánchez Rodríguez y Alejandro Muñoz González a 20/11.
+
+Las pruebas de la primera iteración fueron realizadas después de la formación en testing, que hizo que el equipo generase en primer momento un informe de pruebas, en el que se incluyen los parámetros analizados, los posibles valores de entrada, la cobertura elegida y los casos de prueba. A continuación, se muestran extractos del archivo que muestran este informe:  
+   
+**Parámetros analizados**
+| Variable| Tipo de Dato  |
+|------------|------------|
+| Username   | String |
+| Password   | String |
 
 
+**Posibles valores de entrada**
+       
 | PARÁMETROS | VALORES DE PRUEBA                           |
 |------------|--------------------------------------------|
 | Username   | {Pablo, null, <cadena de más de 255 caracteres>} |
 | Password   | {123$3245ABC, null, <cadena de más de 255 caracteres>} |
 
 
+**Cobertura elegida**  
+Para esta prueba hemos elegido una cobertura paire-wise añadiendo la conjetura de errores
 
 
-
+**Casos de prueba**
 | Username                        | Password                        |
 |---------------------------------|---------------------------------|
 | Pablo                           | 123$3245ABC                    |
