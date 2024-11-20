@@ -37,3 +37,62 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 
 **Capa de Persistencia**
 * DAO_MetaDatos
+
+
+# Testing
+
+**Parámetros analizados**
+| Variable| Tipo de Dato  |
+|------------|------------|
+| id   | int |
+| nombre   | String |
+| descripcion   | String |
+| valor   | String |
+
+
+
+
+**Posibles valores de entrada**
+
+| ATRIBUTO     | VALORES DE PRUEBA                           |
+|--------------|--------------------------------------------|
+| id           | {1, null, -1}                              |
+| nombre       | {NombreEjemplo, null, <cadena de más de 255 caracteres>} |
+| descripcion  | {Descripción válida, null, <cadena de más de 255 caracteres>} |
+| valor        | {ValorEjemplo, null, <cadena de más de 255 caracteres>} |
+
+**Cobertura elegida**  
+Para esta prueba hemos elegido una cobertura paire-wise añadiendo la conjetura de errores.
+
+**Casos de prueba**
+
+| id        | nombre                        | descripcion                     | valor                           |
+|-----------|-------------------------------|---------------------------------|---------------------------------|
+| 1         | NombreEjemplo                 | Descripción válida              | ValorEjemplo                   |
+| 1         | NombreEjemplo                 | Descripción válida              | null                           |
+| 1         | NombreEjemplo                 | Descripción válida              | <cadena de más de 255 caracteres> |
+| 1         | NombreEjemplo                 | null                            | ValorEjemplo                   |
+| 1         | NombreEjemplo                 | null                            | null                           |
+| 1         | NombreEjemplo                 | null                            | <cadena de más de 255 caracteres> |
+| 1         | NombreEjemplo                 | <cadena de más de 255 caracteres> | ValorEjemplo                   |
+| 1         | NombreEjemplo                 | <cadena de más de 255 caracteres> | null                           |
+| 1         | NombreEjemplo                 | <cadena de más de 255 caracteres> | <cadena de más de 255 caracteres> |
+| null      | NombreEjemplo                 | Descripción válida              | ValorEjemplo                   |
+| null      | NombreEjemplo                 | Descripción válida              | null                           |
+| null      | NombreEjemplo                 | Descripción válida              | <cadena de más de 255 caracteres> |
+| null      | NombreEjemplo                 | null                            | ValorEjemplo                   |
+| null      | NombreEjemplo                 | null                            | null                           |
+| null      | NombreEjemplo                 | null                            | <cadena de más de 255 caracteres> |
+| null      | NombreEjemplo                 | <cadena de más de 255 caracteres> | ValorEjemplo                   |
+| null      | NombreEjemplo                 | <cadena de más de 255 caracteres> | null                           |
+| null      | NombreEjemplo                 | <cadena de más de 255 caracteres> | <cadena de más de 255 caracteres> |
+| -1        | NombreEjemplo                 | Descripción válida              | ValorEjemplo                   |
+| -1        | NombreEjemplo                 | Descripción válida              | null                           |
+| -1        | NombreEjemplo                 | Descripción válida              | <cadena de más de 255 caracteres> |
+| -1        | NombreEjemplo                 | null                            | ValorEjemplo                   |
+| -1        | NombreEjemplo                 | null                            | null                           |
+| -1        | NombreEjemplo                 | null                            | <cadena de más de 255 caracteres> |
+| -1        | NombreEjemplo                 | <cadena de más de 255 caracteres> | ValorEjemplo                   |
+| -1        | NombreEjemplo                 | <cadena de más de 255 caracteres> | null                           |
+| -1        | NombreEjemplo                 | <cadena de más de 255 caracteres> | <cadena de más de 255 caracteres> |
+
