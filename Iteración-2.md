@@ -18,4 +18,22 @@ Realizado por Jun Hao Lin y Alejandro Rodríguez Saludador el día 19/11.
 ![image](https://github.com/user-attachments/assets/98f24f68-08fe-4909-bcaa-a58c5e1af2db)
 ![image](https://github.com/user-attachments/assets/560f299f-64f2-414e-a94f-f936cfa13921)
 ![image](https://github.com/user-attachments/assets/62099169-a3c7-4e6b-9524-41105389a41c)
+# Implementación
+Realizado por Jun Hao Lin y Alejandro Rodríguez Saludador el día 20/11.
 
+Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las siguientes clases:
+
+## Cliente
+**Capa de Presentación**
+* IU_AñadirMetaDatos
+* IU_GestionMetaDatos
+* IU_EliminarMetaDatos
+
+## Servidor
+**Capa de Dominio**
+* ControlMetaDatosCliente
+* ControlMetaDatosServidor
+* MetaDato
+
+**Capa de Persistencia**
+* DAO_MetaDatos
