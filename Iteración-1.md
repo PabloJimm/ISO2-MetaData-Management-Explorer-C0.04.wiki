@@ -39,3 +39,29 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 **Capa de Persistencia**
 * Servidor
 
+# Testing
+
+
+| PARÁMETROS | VALORES DE PRUEBA                           |
+|------------|--------------------------------------------|
+| Username   | {Pablo, null, <cadena de más de 255 caracteres>} |
+| Password   | {123$3245ABC, null, <cadena de más de 255 caracteres>} |
+
+
+
+
+
+| Username                        | Password                        |
+|---------------------------------|---------------------------------|
+| Pablo                           | 123$3245ABC                    |
+| Pablo                           | null                            |
+| Pablo                           | <cadena de más de 255 caracteres> |
+| Null                            | 123$3245ABC                    |
+| Null                            | null                            |
+| Null                            | <cadena de más de 255 caracteres> |
+| <cadena de más de 255 caracteres> | 123$3245ABC                    |
+| <cadena de más de 255 caracteres> | null                            |
+| <cadena de más de 255 caracteres> | <cadena de más de 255 caracteres> |
+
+
+
