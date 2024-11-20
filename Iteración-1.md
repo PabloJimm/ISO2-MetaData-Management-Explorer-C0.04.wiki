@@ -60,7 +60,7 @@ Las pruebas de la primera iteración fueron realizadas después de la formación
 
 
 **Cobertura elegida**  
-Para esta prueba hemos elegido una cobertura paire-wise añadiendo la conjetura de errores
+Para esta prueba hemos elegido una cobertura paire-wise añadiendo la conjetura de errores.
 
 
 **Casos de prueba**
