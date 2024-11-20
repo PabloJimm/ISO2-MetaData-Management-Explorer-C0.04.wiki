@@ -40,7 +40,7 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 * Servidor
 
 # Testing
-Realizado por Daniel Sánchez Rodríguez y Alejandro Muñoz González a 20/11.
+Realizado por Daniel Sánchez Rodríguez y Alejandro Muñoz González a 19/11.
 
 Las pruebas de la primera iteración fueron realizadas después de la formación en testing, que hizo que el equipo generase en primer momento un informe de pruebas, en el que se incluyen los parámetros analizados, los posibles valores de entrada, la cobertura elegida y los casos de prueba. A continuación, se muestran extractos del archivo que muestran este informe:  
    
