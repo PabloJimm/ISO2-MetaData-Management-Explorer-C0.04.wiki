@@ -40,6 +40,11 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 
 
 # Testing
+Realizado por Daniel Sánchez Rodríguez y Alejandro Muñoz González a 20/11. 
+   
+Las pruebas de la segunda iteración se llevaron a cabo tras la formación en testing, lo que permitió al equipo generar un nuevo informe de pruebas. En este informe se detallan los parámetros analizados, los posibles valores de entrada, la cobertura elegida para esta iteración y los casos de prueba correspondientes. A continuación, se presentan extractos del archivo que reflejan este informe:
+
+
 
 **Parámetros analizados**
 | Variable| Tipo de Dato  |
@@ -62,37 +67,19 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 | valor        | {ValorEjemplo, null, <cadena de más de 255 caracteres>} |
 
 **Cobertura elegida**  
-Para esta prueba hemos elegido una cobertura paire-wise añadiendo la conjetura de errores.
-
+Para esta prueba hemos elegido una cobertura each-use añadiendo la conjetura de errores.  
+  
 **Casos de prueba**
 
 | id        | nombre                        | descripcion                     | valor                           |
 |-----------|-------------------------------|---------------------------------|---------------------------------|
 | 1         | NombreEjemplo                 | Descripción válida              | ValorEjemplo                   |
+| null      | NombreEjemplo                 | Descripción válida              | ValorEjemplo                   |
+| -1        | NombreEjemplo                 | Descripción válida              | ValorEjemplo                   |
+| 1         | null                          | Descripción válida              | ValorEjemplo                   |
+| 1         | <cadena de más de 255 caracteres> | Descripción válida              | ValorEjemplo                   |
+| 1         | NombreEjemplo                 | null                            | ValorEjemplo                   |
+| 1         | NombreEjemplo                 | <cadena de más de 255 caracteres> | ValorEjemplo                   |
 | 1         | NombreEjemplo                 | Descripción válida              | null                           |
 | 1         | NombreEjemplo                 | Descripción válida              | <cadena de más de 255 caracteres> |
-| 1         | NombreEjemplo                 | null                            | ValorEjemplo                   |
-| 1         | NombreEjemplo                 | null                            | null                           |
-| 1         | NombreEjemplo                 | null                            | <cadena de más de 255 caracteres> |
-| 1         | NombreEjemplo                 | <cadena de más de 255 caracteres> | ValorEjemplo                   |
-| 1         | NombreEjemplo                 | <cadena de más de 255 caracteres> | null                           |
-| 1         | NombreEjemplo                 | <cadena de más de 255 caracteres> | <cadena de más de 255 caracteres> |
-| null      | NombreEjemplo                 | Descripción válida              | ValorEjemplo                   |
-| null      | NombreEjemplo                 | Descripción válida              | null                           |
-| null      | NombreEjemplo                 | Descripción válida              | <cadena de más de 255 caracteres> |
-| null      | NombreEjemplo                 | null                            | ValorEjemplo                   |
-| null      | NombreEjemplo                 | null                            | null                           |
-| null      | NombreEjemplo                 | null                            | <cadena de más de 255 caracteres> |
-| null      | NombreEjemplo                 | <cadena de más de 255 caracteres> | ValorEjemplo                   |
-| null      | NombreEjemplo                 | <cadena de más de 255 caracteres> | null                           |
-| null      | NombreEjemplo                 | <cadena de más de 255 caracteres> | <cadena de más de 255 caracteres> |
-| -1        | NombreEjemplo                 | Descripción válida              | ValorEjemplo                   |
-| -1        | NombreEjemplo                 | Descripción válida              | null                           |
-| -1        | NombreEjemplo                 | Descripción válida              | <cadena de más de 255 caracteres> |
-| -1        | NombreEjemplo                 | null                            | ValorEjemplo                   |
-| -1        | NombreEjemplo                 | null                            | null                           |
-| -1        | NombreEjemplo                 | null                            | <cadena de más de 255 caracteres> |
-| -1        | NombreEjemplo                 | <cadena de más de 255 caracteres> | ValorEjemplo                   |
-| -1        | NombreEjemplo                 | <cadena de más de 255 caracteres> | null                           |
-| -1        | NombreEjemplo                 | <cadena de más de 255 caracteres> | <cadena de más de 255 caracteres> |
 
