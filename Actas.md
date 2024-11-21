@@ -136,7 +136,7 @@ La reunión se llevó acabo el dia 16/11/2024 de forma telemática por Microsof 
 En esta reunión, ya que llevabamos bastante atrasado el proyecto, establecimos los encargados de cada fase del PDU de los 3 primeros grupos funcionales.
 
 * George Felician Soldubanu y Pablo Jimenez Parada -> Requisitos y Análisis
-* Jun Hao Lin y Alejandro Rodriguez Saludador -> Cambio de diagrama
+* Jun Hao Lin y Alejandro Rodriguez Saludador -> Diseño e Implementación
 * Alejandro Muñoz Gonzalez y Daniel Sanchez Rodriguez -> Testing
  
 **Próximas reuniones**
