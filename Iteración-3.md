@@ -46,3 +46,53 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 **Capa de Persistencia**
 * DAO_Proyectos
 
+
+# Testing
+Realizado por Daniel Sánchez Rodríguez y Alejandro Muñoz González a 20/11. 
+   
+Las pruebas de la tercera iteración se llevaron a cabo tras la formación en testing, lo que permitió al equipo generar un nuevo informe de pruebas. En este informe se detallan los parámetros analizados, los posibles valores de entrada, la cobertura elegida para esta iteración y los casos de prueba correspondientes. A continuación, se presentan extractos del archivo que reflejan este informe:
+
+
+
+**Parámetros analizados**
+| Variable| Tipo de Dato  |
+|------------|------------|
+| id   | int |
+| nombre   | String |
+| estado | String |
+| implicados   | List |
+| tareas   | List |
+
+**Posibles valores de entrada**
+
+
+| ATRIBUTO      | VALORES DE PRUEBA                           |
+|---------------|--------------------------------------------|
+| id            | {1, null, -1}                              |
+| nombre        | {NombreEjemplo, null, <cadena de más de 255 caracteres>} |
+| estado        | {En progreso, null, <cadena de más de 255 caracteres>} |
+| implicados    | {ListaVálida, null, [] (lista vacía)}      |
+| tareas        | {ListaVálida, null, [] (lista vacía)}      |
+
+
+**Cobertura elegida**  
+Para esta prueba hemos elegido una cobertura each-use añadiendo la conjetura de errores.  
+  
+**Casos de prueba**
+
+| id        | nombre                        | estado                      | implicados     | tareas        |
+|-----------|-------------------------------|-----------------------------|----------------|---------------|
+| 1         | NombreEjemplo                 | En progreso                 | ListaVálida    | ListaVálida   |
+| null      | NombreEjemplo                 | En progreso                 | ListaVálida    | ListaVálida   |
+| -1        | NombreEjemplo                 | En progreso                 | ListaVálida    | ListaVálida   |
+| 1         | null                          | En progreso                 | ListaVálida    | ListaVálida   |
+| 1         | <cadena de más de 255 caracteres> | En progreso                 | ListaVálida    | ListaVálida   |
+| 1         | NombreEjemplo                 | null                        | ListaVálida    | ListaVálida   |
+| 1         | NombreEjemplo                 | <cadena de más de 255 caracteres> | ListaVálida    | ListaVálida   |
+| 1         | NombreEjemplo                 | En progreso                 | null           | ListaVálida   |
+| 1         | NombreEjemplo                 | En progreso                 | [] (lista vacía) | ListaVálida   |
+| 1         | NombreEjemplo                 | En progreso                 | ListaVálida    | null          |
+| 1         | NombreEjemplo                 | En progreso                 | ListaVálida    | [] (lista vacía) |
+
+
+
