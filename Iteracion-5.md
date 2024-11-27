@@ -12,7 +12,7 @@ Aquí tienes la descripción del diagrama siguiendo la estructura solicitada:
 
 * Interfaz: Dos clases interfaz (IU_MedirCalidad, IU_EvaluarCalidad) que permiten al Gestor Calidad realizar las mediciones y evaluaciones de calidad de datos sobre los mapas de activos de datos.
 
-* Controlador: Una clase controlador (ControlCalidad) que actúa como intermediario entre las interfaces de usuario y la capa de acceso a datos. 
+* Controlador: Dos clase controlador (ControlCalidad), una para cliente y otra para servidor, que actúa como intermediario entre las interfaces de usuario y la capa de acceso a datos. 
 * Entity: Una clase entidad (DAO_Resultados) encargada de actualizar la base de datos con los resultados de las mediciones y evaluaciones de calidad de datos. 
 
 
