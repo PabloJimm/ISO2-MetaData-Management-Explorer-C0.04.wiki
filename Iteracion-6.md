@@ -1,1 +1,19 @@
-asdasd
+Para la cuarta iteración definimos la implementación del Grupo Funcional "Administrar permisos de acceso"  
+# Requisitos  
+Realizado por Alejandro Muños González y Daniel Sánchez Rodríguez el día 27/11.  
+
+Definimos un actor como Seguridad que será el rol encargado de Administrar los permisos de acceso a los distintos tipos de usuario para que puedan acceder a los recursos gestionados por la herramienta en función de las políticas de seguridad establecidas.  
+
+# Analisis  
+
+* Interfaz: Tres clases interfaz (IU_GestionarPermisos, IU_AsignarRoles, IU_VerificarAccesos) que permiten al Administrador de Permisos realizar las acciones necesarias, como gestionar los permisos de acceso, asignar roles a los usuarios y verificar los accesos a los recursos gestionados por la herramienta.
+
+* Controlador: Dos clase controlador (ControlPermisos), una para cliente y otra para servidor, una  que actúa como intermediario entre las interfaces de usuario y la capa de acceso a datos, procesando las solicitudes recibidas para gestionar los permisos y roles de los usuarios, y asegurándose de que los accesos sean configurados correctamente según las acciones solicitadas.
+
+* Entity: Una clase entidad (DAO_Permisos) encargada de actualizar la base de datos con los cambios realizados según las acciones del sistema, gestionando la información de los roles, permisos de los usuarios y los recursos a los que tienen acceso.
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/63e4304d-5b71-429e-aab3-2498e55e4326)
