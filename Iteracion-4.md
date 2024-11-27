@@ -1,4 +1,4 @@
-Para la cuarta iteración definimos la implementación del Grupo Funcional "Gestión de Metadatos"  
+Para la cuarta iteración definimos la implementación del Grupo Funcional "Realizar Reportes"  
 # Requisitos  
 Realizado por Alejandro Muños González y Daniel Sánchez Rodríguez el día 27/11.  
 
