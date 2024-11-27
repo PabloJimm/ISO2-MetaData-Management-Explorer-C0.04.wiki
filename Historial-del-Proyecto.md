@@ -1,1 +1,0 @@
-En esta pagina se seguira el timeline del proyecto, incluyendo cambios en las estrategias a seguir y variaciones que veamos pertinentes. 
