@@ -7,10 +7,10 @@ Definimos un actor como Gestor Calidad que será el rol encargado de poder elabo
 # Análisis
 Realizado por Alejandro Muños González y Daniel Sánchez Rodríguez el día 27/11.  
 
-Interfaz: Tres clases interfaz (IU_GenerarReporte, IU_ConsultarSolicitudes, IU_VerDetallesReporte) que permiten al Gestor Calidad realizar las acciones necesarias, como generar informes, consultar solicitudes y visualizar detalles.
+* Interfaz: Tres clases interfaz (IU_GenerarReporte, IU_ConsultarSolicitudes, IU_VerDetallesReporte) que permiten al Gestor Calidad realizar las acciones necesarias, como generar informes, consultar solicitudes y visualizar detalles.
 
-Controlador: Dos clases controlador (ControlInformes), una para cliente y otra para servidor, que actúan como intermediario entre las interfaces de usuario y la capa de acceso a datos, procesando las solicitudes recibidas.
+* Controlador: Dos clases controlador (ControlInformes), una para cliente y otra para servidor, que actúan como intermediario entre las interfaces de usuario y la capa de acceso a datos, procesando las solicitudes recibidas.
 
-Entity: Una clase entidad (DAO_Informes) encargada de actualizar la base de datos con los cambios realizados según las acciones del sistema.
+* Entity: Una clase entidad (DAO_Informes) encargada de actualizar la base de datos con los cambios realizados según las acciones del sistema.
 
 ![image](https://github.com/user-attachments/assets/ea6c97f4-90c7-4d15-a45c-1dda3a80b518)
