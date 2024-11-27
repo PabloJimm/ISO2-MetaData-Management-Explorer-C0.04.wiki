@@ -1,6 +1,16 @@
 Para la cuarta iteración definimos la implementación del Grupo Funcional "Gestión de Metadatos"  
 # Requisitos  
-Realizado por Alejandro Muños González y Daniel Sánchez Rodríguez el día 18/11.  
+Realizado por Alejandro Muños González y Daniel Sánchez Rodríguez el día 27/11.  
 
 Definimos un actor como Gestor Calidad que será el rol encargado de poder elaborar los informes de calidad de datos sobre los mapas de activos de datos a quien lo solicite.
 
+# Análisis
+Realizado por Alejandro Muños González y Daniel Sánchez Rodríguez el día 27/11.  
+
+Interfaz: Tres clases interfaz (IU_GenerarReporte, IU_ConsultarSolicitudes, IU_VerDetallesReporte) que permiten al Gestor Calidad realizar las acciones necesarias, como generar informes, consultar solicitudes y visualizar detalles.
+
+Controlador: Dos clases controlador (ControlInformes), una para cliente y otra para servidor, que actúan como intermediario entre las interfaces de usuario y la capa de acceso a datos, procesando las solicitudes recibidas.
+
+Entity: Una clase entidad (DAO_Informes) encargada de actualizar la base de datos con los cambios realizados según las acciones del sistema.
+
+![image](https://github.com/user-attachments/assets/ea6c97f4-90c7-4d15-a45c-1dda3a80b518)
