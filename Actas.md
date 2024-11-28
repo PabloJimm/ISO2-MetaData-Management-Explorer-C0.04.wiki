@@ -129,7 +129,7 @@ Dado que hemos hecho un diagrama que no corresponde a una aplicación cliente se
 
 **Horario de la reunión**
 
-La reunión se llevó acabo el dia 16/11/2024 de forma telemática por Microsof Teams. La reunión duró 1h. Hora Inicio: 10:00. Hora Fin: 10:45
+La reunión se llevó acabo el dia 16/11/2024 de forma telemática por Microsof Teams. La reunión duró 45min. Hora Inicio: 10:00. Hora Fin: 10:45
 
 **Desarrollo de la reunión**
 
@@ -145,7 +145,7 @@ Hemos establecido una reunión la siguiente semana sin haber determinado un día
 
 **Reconocimiento de errores**
 
-Tenemos que ir al día con el proyecto y e intentar no retrasarlo de ninguna manera
+Tenemos que ir al día con el proyecto e intentar no retrasarlo de ninguna manera
 
 
 
