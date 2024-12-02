@@ -20,3 +20,9 @@ Aquí tienes la descripción del diagrama siguiendo la estructura solicitada:
 ![image](https://github.com/user-attachments/assets/983a3314-446a-4818-9d73-428678dddee0)
 
 
+#Diseño
+
+<img width="578" alt="It4Diseño" src="https://github.com/user-attachments/assets/48865352-1e5c-409f-a4b5-719472b4dfc3">
+
+
+
