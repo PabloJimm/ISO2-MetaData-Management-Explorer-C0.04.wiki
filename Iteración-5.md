@@ -21,7 +21,7 @@ Aquí tienes la descripción del diagrama siguiendo la estructura solicitada:
 
 
 # Diseño
-
+Realizado por Pablo Jiménez Parada y George Felician Soldubanu el día 1/12.
 <img width="1147" alt="It4Diseño" src="https://github.com/user-attachments/assets/bcc3b86b-1484-4206-9bfd-a1cb588920a3">
 
 
