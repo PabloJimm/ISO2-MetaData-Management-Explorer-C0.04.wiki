@@ -34,8 +34,9 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 * IU_VerificarAccesos
 ## Servidor
 **Capa de Dominio**  
-* ControlPermisosCliente
-* ControlPermisosServidor
-* ParametrosPermisos
-**Capa de Persistencia** 
+* ControlPermisosCliente  
+* ControlPermisosServidor  
+* ParametrosPermisos   
+
+**Capa de Persistencia**  
 *DAO_Permisos
