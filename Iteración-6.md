@@ -17,3 +17,8 @@ Definimos un actor como Seguridad que será el rol encargado de Administrar los 
 
 
 ![image](https://github.com/user-attachments/assets/63e4304d-5b71-429e-aab3-2498e55e4326)
+
+# Diseño
+
+<img width="1138" alt="It5Diseño" src="https://github.com/user-attachments/assets/423111fb-3ba2-4c41-8b40-3a2ee42dbfd8">
+
