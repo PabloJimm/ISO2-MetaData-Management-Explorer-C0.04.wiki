@@ -22,3 +22,20 @@ Definimos un actor como Seguridad que será el rol encargado de Administrar los 
 Realizado por Pablo Jiménez Parada y George Felician Soldubanu el día 1/12.
 <img width="1138" alt="It5Diseño" src="https://github.com/user-attachments/assets/423111fb-3ba2-4c41-8b40-3a2ee42dbfd8">
 
+# Implementación 
+Realizado por Pablo Jiménez Parada y George Felician Soldubanu el día 2/12.  
+
+Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las siguientes clases:
+
+## Cliente
+**Capa de Presentación**  
+* IU_GestionarPermisos
+* IU_AsignarRoles
+* IU_VerificarAccesos
+## Servidor
+**Capa de Dominio**  
+* ControlPermisosCliente
+* ControlPermisosServidor
+* ParametrosPermisos
+**Capa de Persistencia** 
+*DAO_Permisos
