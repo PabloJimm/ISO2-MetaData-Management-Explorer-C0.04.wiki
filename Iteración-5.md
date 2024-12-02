@@ -36,7 +36,8 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 **Capa de Dominio**  
 * ControlCalidadCliente
 * ControlPermisosServidor
-* Parametros
+* Parametros  
+
 **Capa de Persistencia**  
 * DAO_Permisos
 
