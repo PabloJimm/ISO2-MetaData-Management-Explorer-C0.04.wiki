@@ -24,6 +24,19 @@ Aquí tienes la descripción del diagrama siguiendo la estructura solicitada:
 Realizado por Pablo Jiménez Parada y George Felician Soldubanu el día 1/12.
 <img width="1157" alt="It6Diseño" src="https://github.com/user-attachments/assets/229074ac-0db4-4dc3-a4e7-ccc868e0c06f">
 
+# Implementación 
+Realizado por Pablo Jiménez Parada y George Felician Soldubanu el día 2/12.  
 
-
+Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las siguientes clases:
+## Cliente
+**Capa de Presentación**  
+* IU_EvaluarCalidad
+* IU_MedirCalidad  
+## Servidor
+**Capa de Dominio**  
+* ControlCalidadCliente
+* ControlPermisosServidor
+* Parametros
+**Capa de Persistencia**  
+* DAO_Permisos
 
