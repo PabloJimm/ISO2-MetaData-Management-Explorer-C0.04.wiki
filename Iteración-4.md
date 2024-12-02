@@ -16,7 +16,7 @@ Realizado por Alejandro Muños González y Daniel Sánchez Rodríguez el día 27
 ![image](https://github.com/user-attachments/assets/ea6c97f4-90c7-4d15-a45c-1dda3a80b518)
 
 # Diseño 
-Realizado por Pablo Jiménez Parada y George Felician Soldubanu el día 2/12.
+Realizado por Pablo Jiménez Parada y George Felician Soldubanu el día 1/12.
 ![DiseñoIt4](https://github.com/user-attachments/assets/e9c77dce-a568-42e5-a913-fb2ef7969517)
 
   
