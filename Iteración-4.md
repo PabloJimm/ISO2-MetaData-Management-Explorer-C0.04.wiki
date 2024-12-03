@@ -39,7 +39,83 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 **Capa de Persistencia**  
 * DAO_Informes
 
+# Testing
+Realizado por Jun Hao Lin y Alejandro Rodríguez Saludador a 03/12. 
+   
+Las pruebas de la cuarta iteración se llevaron a cabo tras la formación en testing, lo que permitió al equipo generar un nuevo informe de pruebas. En este informe se detallan los parámetros analizados, los posibles valores de entrada, la cobertura elegida para esta iteración y los casos de prueba correspondientes. A continuación, se presentan extractos del archivo que reflejan este informe:
 
+
+
+**Parámetros analizados**
+#### Clase "Reporte"
+| Variable| Tipo de Dato  |
+|------------|------------|
+| id   | int |
+| titulo   | String |
+| contenido | String |
+| fechaCreacion   | Date |
+| estado   | String |
+| attribute   | |
+
+#### Clase "Solicitud"
+| Variable| Tipo de Dato  |
+|------------|------------|
+| id   | int |
+| descripcion   | String |
+| estado | String |
+| attribute   |  |
+
+
+**Posibles valores de entrada**
+#### Clase "Reporte"
+| **Atributo**     | **Valores de Prueba**                                        |
+|-------------------|-------------------------------------------------------------|
+| id               | {1, null, -1}                                               |
+| titulo           | {“TítuloEjemplo”, null, “<cadena de más de 255 caracteres>”} |
+| contenido        | {“ContenidoEjemplo”, null, “<cadena de más de 255 caracteres>”} |
+| fechaCreacion    | {“2024-12-01”, null}                                        |
+| estado           | {“En progreso”, null, “<cadena de más de 255 caracteres>”}   |
+| attribute        | {“AtributoVálido”, null}                                    |
+
+#### Clase "Solicitud"
+| **Atributo**     | **Valores de Prueba**                                        |
+|-------------------|-------------------------------------------------------------|
+| id               | {1, null, -1}                                               |
+| descripcion      | {“DescripciónEjemplo”, null, “<cadena de más de 255 caracteres>”} |
+| estado           | {“En progreso”, null, “<cadena de más de 255 caracteres>”}   |
+| attribute        | {“AtributoVálido”, null}                                    |
+
+
+**Cobertura elegida**  
+Para esta prueba hemos elegido una cobertura each-use añadiendo la conjetura de errores.
+
+
+**Casos de prueba**
+#### Clase "Reporte"
+| **id** | **titulo**               | **contenido**            | **fechaCreacion** | **estado**    | **attribute**       |
+|--------|--------------------------|--------------------------|-------------------|---------------|---------------------|
+| 1      | TítuloEjemplo            | ContenidoEjemplo         | 2024-12-01        | En progreso   | AtributoVálido      |
+| null   | TítuloEjemplo            | ContenidoEjemplo         | 2024-12-01        | En progreso   | AtributoVálido      |
+| -1     | TítuloEjemplo            | ContenidoEjemplo         | 2024-12-01        | En progreso   | AtributoVálido      |
+| 1      | null                     | ContenidoEjemplo         | 2024-12-01        | En progreso   | AtributoVálido      |
+| 1      | <cadena de más de 255 caracteres> | ContenidoEjemplo | 2024-12-01        | En progreso   | AtributoVálido      |
+| 1      | TítuloEjemplo            | null                     | 2024-12-01        | En progreso   | AtributoVálido      |
+| 1      | TítuloEjemplo            | <cadena de más de 255 caracteres> | 2024-12-01 | En progreso   | AtributoVálido      |
+| 1      | TítuloEjemplo            | ContenidoEjemplo         | null              | En progreso   | AtributoVálido      |
+| 1      | TítuloEjemplo            | ContenidoEjemplo         | 2024-12-01        | null          | AtributoVálido      |
+| 1      | TítuloEjemplo            | ContenidoEjemplo         | 2024-12-01        | En progreso   | null                |
+
+#### Clase "Solicitud"
+| **id** | **descripcion**          | **estado**              | **attribute**       |
+|--------|--------------------------|-------------------------|---------------------|
+| 1      | DescripciónEjemplo       | En progreso            | AtributoVálido      |
+| null   | DescripciónEjemplo       | En progreso            | AtributoVálido      |
+| -1     | DescripciónEjemplo       | En progreso            | AtributoVálido      |
+| 1      | null                     | En progreso            | AtributoVálido      |
+| 1      | <cadena de más de 255 caracteres> | En progreso    | AtributoVálido      |
+| 1      | DescripciónEjemplo       | null                   | AtributoVálido      |
+| 1      | DescripciónEjemplo       | <cadena de más de 255 caracteres> | AtributoVálido |
+| 1      | DescripciónEjemplo       | En progreso            | null                |
 
 
   
