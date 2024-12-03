@@ -41,3 +41,44 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 **Capa de Persistencia**  
 * DAO_Permisos
 
+# Testing
+Realizado por Jun Hao Lin y Alejandro Rodríguez Saludador a 03/12. 
+   
+Las pruebas de la quinta iteración se llevaron a cabo tras la formación en testing, lo que permitió al equipo generar un nuevo informe de pruebas. En este informe se detallan los parámetros analizados, los posibles valores de entrada, la cobertura elegida para esta iteración y los casos de prueba correspondientes. A continuación, se presentan extractos del archivo que reflejan este informe:
+
+
+**Parámetros analizados**
+| Variable| Tipo de Dato  |
+|------------|------------|
+| tipoOperacion   | String |
+| usuario   | String |
+| recurso | String |
+| accion   | String |
+
+
+**Posibles valores de entrada**
+| **Atributo**     | **Valores de Prueba**                                        |
+|-------------------|-------------------------------------------------------------|
+| tipoOperacion    | {“OperaciónEjemplo”, null, “<cadena de más de 255 caracteres>”} |
+| usuario          | {“UsuarioEjemplo”, null, “<cadena de más de 255 caracteres>”}   |
+| recurso          | {“RecursoEjemplo”, null, “<cadena de más de 255 caracteres>”}   |
+| accion           | {“AccionEjemplo”, null, “<cadena de más de 255 caracteres>”}    |
+| fecha            | {“2024-12-01”, null}                                         |
+
+**Cobertura elegida**  
+Para esta prueba hemos elegido una cobertura each-use añadiendo la conjetura de errores.
+
+
+**Casos de prueba**
+| **tipoOperacion**         | **usuario**            | **recurso**            | **accion**            | **fecha**     |
+|---------------------------|------------------------|-------------------------|-----------------------|---------------|
+| OperaciónEjemplo          | UsuarioEjemplo         | RecursoEjemplo          | AccionEjemplo         | 2024-12-01    |
+| null                      | UsuarioEjemplo         | RecursoEjemplo          | AccionEjemplo         | 2024-12-01    |
+| <cadena de más de 255 caracteres> | UsuarioEjemplo | RecursoEjemplo          | AccionEjemplo         | 2024-12-01    |
+| OperaciónEjemplo          | null                  | RecursoEjemplo          | AccionEjemplo         | 2024-12-01    |
+| OperaciónEjemplo          | <cadena de más de 255 caracteres> | RecursoEjemplo | AccionEjemplo         | 2024-12-01    |
+| OperaciónEjemplo          | UsuarioEjemplo         | null                   | AccionEjemplo         | 2024-12-01    |
+| OperaciónEjemplo          | UsuarioEjemplo         | <cadena de más de 255 caracteres> | AccionEjemplo | 2024-12-01    |
+| OperaciónEjemplo          | UsuarioEjemplo         | RecursoEjemplo          | null                 | 2024-12-01    |
+| OperaciónEjemplo          | UsuarioEjemplo         | RecursoEjemplo          | <cadena de más de 255 caracteres> | 2024-12-01 |
+| OperaciónEjemplo          | UsuarioEjemplo         | RecursoEjemplo          | AccionEjemplo         | null          |
