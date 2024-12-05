@@ -47,7 +47,7 @@ Las pruebas de la cuarta iteración se llevaron a cabo tras la formación en tes
 
 
 **Parámetros analizados**
-#### Clase "Reporte"
+ _Clase "Reporte"_
 | Variable| Tipo de Dato  |
 |------------|------------|
 | id   | int |
@@ -57,7 +57,7 @@ Las pruebas de la cuarta iteración se llevaron a cabo tras la formación en tes
 | estado   | String |
 | attribute   | |
 
-#### Clase "Solicitud"
+ _Clase "Solicitud"_
 | Variable| Tipo de Dato  |
 |------------|------------|
 | id   | int |
@@ -67,7 +67,7 @@ Las pruebas de la cuarta iteración se llevaron a cabo tras la formación en tes
 
 
 **Posibles valores de entrada**
-#### Clase "Reporte"
+_Clase "Reporte"_
 | **Atributo**     | **Valores de Prueba**                                        |
 |-------------------|-------------------------------------------------------------|
 | id               | {1, null, -1}                                               |
@@ -91,7 +91,7 @@ Para esta prueba hemos elegido una cobertura each-use añadiendo la conjetura de
 
 
 **Casos de prueba**
-#### Clase "Reporte"
+ _Clase "Reporte"_
 | **id** | **titulo**               | **contenido**            | **fechaCreacion** | **estado**    | **attribute**       |
 |--------|--------------------------|--------------------------|-------------------|---------------|---------------------|
 | 1      | TítuloEjemplo            | ContenidoEjemplo         | 2024-12-01        | En progreso   | AtributoVálido      |
@@ -105,7 +105,7 @@ Para esta prueba hemos elegido una cobertura each-use añadiendo la conjetura de
 | 1      | TítuloEjemplo            | ContenidoEjemplo         | 2024-12-01        | null          | AtributoVálido      |
 | 1      | TítuloEjemplo            | ContenidoEjemplo         | 2024-12-01        | En progreso   | null                |
 
-#### Clase "Solicitud"
+ _Clase "Solicitud"_
 | **id** | **descripcion**          | **estado**              | **attribute**       |
 |--------|--------------------------|-------------------------|---------------------|
 | 1      | DescripciónEjemplo       | En progreso            | AtributoVálido      |
