@@ -1,6 +1,6 @@
 Para la cuarta iteración definimos la implementación del Grupo Funcional "Administrar permisos de acceso"  
 # Requisitos  
-Realizado por Alejandro Muños González y Daniel Sánchez Rodríguez el día 27/11.  
+Realizado por Alejandro Muñoz González y Daniel Sánchez Rodríguez el día 27/11.  
 
 Definimos un actor como Seguridad que será el rol encargado de Administrar los permisos de acceso a los distintos tipos de usuario para que puedan acceder a los recursos gestionados por la herramienta en función de las políticas de seguridad establecidas.  
 
