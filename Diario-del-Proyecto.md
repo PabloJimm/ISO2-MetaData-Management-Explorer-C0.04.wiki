@@ -31,3 +31,7 @@ El Plan de Uso de Diseño (PUD) del proyecto fue actualizado con el objetivo de 
 1. Fecha de Entrega del Proyecto -> Antes: 2/01/2024 // Después: 11/12/2024
 2. Optimización de Recursos: La simultaneidad en las fases GF4-GF9 asegura que los recursos disponibles se utilicen de manera constante y eficiente, evitando periodos de inactividad. 
 
+## Semana 5
+* Acabadas las iteraciones (4)[]/(5)[]/(6)[] 
+* Comenzadas las iteraciones finales 7/8/9   
+
