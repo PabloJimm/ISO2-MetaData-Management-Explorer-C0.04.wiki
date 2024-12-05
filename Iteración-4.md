@@ -77,7 +77,7 @@ _Clase "Reporte"_
 | estado           | {“En progreso”, null, “<cadena de más de 255 caracteres>”}   |
 | attribute        | {“AtributoVálido”, null}                                    |
 
-#### Clase "Solicitud"
+ _Clase "Solicitud"_
 | **Atributo**     | **Valores de Prueba**                                        |
 |-------------------|-------------------------------------------------------------|
 | id               | {1, null, -1}                                               |
