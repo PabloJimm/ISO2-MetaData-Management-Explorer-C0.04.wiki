@@ -12,4 +12,7 @@ Continuamos con el uso de Diagrama de Comunicación:
 * Interfaz: Tres clases interfaz (IU_SolicitarInforme, IU_VerEstadoSolicitud, IU_VisualizarInforme) que permiten al Implicado realizar las acciones necesarias, como solicitar un informe de calidad de datos, ver el estado de la solicitud y visualizarla.
 * Controlador: Dos clases controlador (ControlCalidad), una para cliente y otra para servidor, que actúan como intermediario entre las interfaces de usuario y la capa de acceso a datos, recogiendo las solicitudes de los Implicados y generando el informe de calidad de datos.
 * Entidad: Una clase entidad (DAO_InformeCalidad) que interactúa con la base de datos para recopilar la información necesaria sobre la calidad de los datos y preparar un informe detallado que sea enviado al controlador.
+
+
+
 ![Diagrama de comunicación (GF8)](https://github.com/user-attachments/assets/6f5894ea-e270-4cc5-a50e-4e2a54b3c1db)
