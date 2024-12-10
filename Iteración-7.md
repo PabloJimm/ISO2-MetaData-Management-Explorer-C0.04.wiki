@@ -1,0 +1,1 @@
+Para la séptima iteración definimos la implementación del Grupo Funcional "Acceder a Metadatos"
