@@ -39,3 +39,45 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 
 **Capa de Persistencia**  
 * DAO_Metadatos
+
+# Testing
+Realizado por Pablo Jimenez Parada y George Felician Soldubanu.  
+   
+En este informe se detallan los parámetros analizados, los posibles valores de entrada, la cobertura elegida para esta iteración y los casos de prueba correspondientes. A continuación, se presentan extractos del archivo que reflejan este informe:
+
+| Variable      | Tipo de Dato |
+|---------------|--------------|
+| Usuario       | String       |
+| Recurso       | String       |
+| Acción        | String       |
+| MetadatoId    | String       |
+| NuevosDatos   | String       |
+
+**Posibles valores de entrada**
+
+| ATRIBUTO      | VALORES DE PRUEBA                           |
+|---------------|--------------------------------------------|
+| Usuario       | {UsuarioEjemplo, null, <cadena de más de 255 caracteres>} |
+| Recurso       | {RecursoEjemplo, null, <cadena de más de 255 caracteres>} |
+| Acción        | {AccionEjemplo, null, <cadena de más de 255 caracteres>}  |
+| MetadatoId    | {12345, null, <cadena no numérica>}         |
+| NuevosDatos   | {DatosEjemplo, null, <cadena de más de 255 caracteres>}   |
+
+Cobertura elegida
+Para esta prueba hemos elegido una cobertura pair-wise donde únicamente realizamos nueve iteraciones.  
+
+**Casos de prueba**
+
+| Usuario        | Recurso        | Acción         | MetadatoId       | NuevosDatos     |
+|----------------|----------------|----------------|------------------|-----------------|
+| UsuarioEjemplo | RecursoEjemplo | AccionEjemplo  | 12345            | DatosEjemplo    |
+| UsuarioEjemplo | null           | CadenaLarga    | null             | CadenaLarga     |
+| UsuarioEjemplo | CadenaLarga    | null           | CadenaNoNumerica | null            |
+| null           | RecursoEjemplo | CadenaLarga    | 12345            | null            |
+| null           | null           | AccionEjemplo  | CadenaNoNumerica | DatosEjemplo    |
+| null           | CadenaLarga    | null           | 12345            | CadenaLarga     |
+| CadenaLarga    | RecursoEjemplo | null           | null             | CadenaLarga     |
+| CadenaLarga    | null           | AccionEjemplo  | 12345            | null            |
+| CadenaLarga    | CadenaLarga    | CadenaLarga    | CadenaNoNumerica | DatosEjemplo    |
+
+
