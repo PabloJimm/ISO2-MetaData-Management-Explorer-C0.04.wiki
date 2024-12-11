@@ -3,7 +3,7 @@ Para la séptima iteración definimos la implementación del Grupo Funcional "Ac
 # Requisitos
 Realizado por Alejandro Rodríguez Saludador y Jun Hao Lin el 9/12.
 
-Definimos un actor como Seguridad, que será el rol encargado de administrar los permisos de acceso para los distintos tipos de usuarios que requieren consultar los metadatos gestionados por la herramienta.
+Definimos un actor como Usuario, que será el rol encargado de administrar los permisos de acceso para los distintos tipos de usuarios que requieren consultar los metadatos gestionados por la herramienta.
 
 # Análisis
 Realizado por Alejandro Rodríguez Saludador y Jun Hao Lin el 9/12.
