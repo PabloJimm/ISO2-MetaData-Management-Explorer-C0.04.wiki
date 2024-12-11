@@ -19,7 +19,8 @@ Continuamos con el uso de Diagrama de Comunicación:
 
 # Diseño
 Realizado por Alejandro Muñoz González y Daniel Sánchez Rodriguez el día 11/12.
-![image](https://github.com/user-attachments/assets/d1162e9b-9122-4f9a-81e1-64ab9dbac8df)# Implementación 
+![image](https://github.com/user-attachments/assets/d1162e9b-9122-4f9a-81e1-64ab9dbac8df)
+# Implementación 
 Realizado por Alejandro Muñoz González y Daniel Sánchez Rodríguez el día 11/12.
 
 Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las siguientes clases:
