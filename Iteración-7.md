@@ -16,3 +16,26 @@ Continuamos con el uso de Diagrama de Comunicación:
 
 
 ![Diagrama de Comuniacion (Gf7)](https://github.com/user-attachments/assets/339ae089-abd2-4f18-b8d2-82841e4a0e20)
+
+# Diseño
+Realizado por Alejandro Muñoz González y Daniel Sánchez Rodriguez el día 11/12.
+![image](https://github.com/user-attachments/assets/cf877576-da65-413a-8fcd-6a725c3acab6)
+# Implementación 
+Realizado por Alejandro Muñoz González y Daniel Sánchez Rodríguez el día 11/12.
+
+Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las siguientes clases:
+
+## Cliente
+**Capa de Presentación**  
+* IU_AccesoMetadatos
+* IU_FiltrarMetadatos
+* IU_VisualizarMetadatos
+
+## Servidor
+**Capa de Dominio**  
+* ControlMetadatosCliente
+* ControlMetadatosServidor  
+* Metadato
+
+**Capa de Persistencia**  
+* DAO_Metadatos
