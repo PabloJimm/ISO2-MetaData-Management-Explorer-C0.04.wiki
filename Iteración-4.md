@@ -46,7 +46,7 @@ Las pruebas de la cuarta iteración se llevaron a cabo tras la formación en tes
 
 
 
-**Parámetros analizados**
+**Parámetros analizados**  
  _Clase "Reporte"_
 | Variable| Tipo de Dato  |
 |------------|------------|
