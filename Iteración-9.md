@@ -40,3 +40,65 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 **Capa de Persistencia**  
 * DAO_Propuestas
 
+# Testing
+Realizado por Pablo Jimenez Parada y George Felician Soldubanu.  
+   
+En este informe se detallan los parámetros analizados, los posibles valores de entrada, la cobertura elegida para esta iteración y los casos de prueba correspondientes. A continuación, se presentan extractos del archivo que reflejan este informe:
+
+**Parámetros analizados**  
+_Clase "Propuesta"_
+| Variable      | Tipo de Dato |
+|---------------|--------------|
+| Usuario       | String       |
+| estado        | String       |
+| datos         | String       |
+| PropuestaId   | String       |
+
+_Clase "DAO_Propuestas"_  
+| Variable      | Tipo de Dato |
+|---------------|--------------|
+| propuestas    | List         |
+
+**Posibles valores de entrada**  
+_Clase "Propuesta"_
+| ATRIBUTO     | VALORES DE PRUEBA                                   |
+|--------------|----------------------------------------------------|
+| Usuario      | {`"UsuarioEjemplo"`, `null`, `"CadenaMuyLarga"`}   |
+| estado       | {`"Activo"`, `"Inactivo"`, `null`, `"CadenaMuyLarga"`} |
+| datos        | {`"DatosEjemplo"`, `null`, `"CadenaMuyLarga"`}     |
+| PropuestaId  | {`"12345"`, `"abcde"`, `null`, `"CadenaMuyLarga"`} |
+
+
+_Clase "DAO_Propuestas"_
+| ATRIBUTO     | VALORES DE PRUEBA                                   |
+|--------------|----------------------------------------------------|
+| propuestas   | {Lista válida, Lista vacía (`[]`), `null`}         |
+
+**Casos de prueba**  
+_Clase "Propuesta"_
+| Usuario       | estado        | datos        | PropuestaId   |
+|---------------|---------------|--------------|---------------|
+| UsuarioEjemplo | Activo        | DatosEjemplo | 12345         |
+| UsuarioEjemplo | Inactivo      | CadenaLarga  | null          |
+| null           | null          | null         | CadenaLarga   |
+| null           | Activo        | DatosEjemplo | 12345         |
+| UsuarioEjemplo | null          | null         | null          |
+| UsuarioEjemplo | CadenaLarga   | DatosEjemplo | null          |
+| null           | CadenaLarga   | null         | 12345         |
+| CadenaLarga    | Activo        | CadenaLarga  | null          |
+| CadenaLarga    | Inactivo      | DatosEjemplo | CadenaLarga   |
+| ""             | ""            | ""           | ""            |
+
+_Clase "DAO_Propuestas"_
+| propuestas                             |
+|----------------------------------------|
+| [{Propuesta válida}]                   |
+| []                                     |
+| null                                   |
+| [{Propuesta válida}, null]             |
+| [{null}]                               |
+| [{Propuesta válida}, {Propuesta válida}]|
+| [{null}, {null}]                       |
+| [{Propuesta válida}, {Propuesta nula}] |
+| [{Propuesta nula}, {Propuesta nula}]   |
+| [{Propuesta válida}, {Propuesta inválida}] |
