@@ -16,3 +16,27 @@ Continuamos con el uso de Diagrama de Comunicación:
 
 
 ![Diagrama de Comunicación (GF9)](https://github.com/user-attachments/assets/b5904326-47ff-44cf-aec1-a895db628518)
+
+# Diseño
+Realizado por Alejandro Muñoz González y Daniel Sánchez Rodriguez el día 11/12.
+![image](https://github.com/user-attachments/assets/4e5cb556-c266-43e3-832d-9654e43505bf)
+# Implementación 
+Realizado por Alejandro Muñoz González y Daniel Sánchez Rodríguez el día 11/12.
+
+Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las siguientes clases:
+
+## Cliente
+**Capa de Presentación**  
+* IU_ProponerDatos
+* IU_VerPropuestas
+* IU_EditarPropuesta
+
+## Servidor
+**Capa de Dominio**  
+* ControlPropuestaCliente
+* ControlPropuestaServidor
+* Propuestas
+
+**Capa de Persistencia**  
+* DAO_Propuestas
+
