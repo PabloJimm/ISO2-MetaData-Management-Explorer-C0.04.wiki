@@ -40,3 +40,69 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 **Capa de Persistencia**  
 * DAO_InformeCalidad
 
+# Testing
+Realizado por Pablo Jimenez Parada y George Felician Soldubanu.  
+   
+En este informe se detallan los parámetros analizados, los posibles valores de entrada, la cobertura elegida para esta iteración y los casos de prueba correspondientes. A continuación, se presentan extractos del archivo que reflejan este informe:
+
+**Parámetros analizados**  
+_Clase "Calidad"_
+| Variable      | Tipo de Dato |
+|---------------|--------------|
+| Usuario       | String       |
+| criterio      | String       |
+| solicitud     | String       |
+
+_Clase "DAO_InformeCalidad"_
+| Variable      | Tipo de Dato |
+|---------------|--------------|
+| listainformes | List         |
+| listaSolicitudes| List       |
+
+**Posibles valores de entrada**  
+_Clase "Calidad"_
+| **Atributo** | **Valores de Prueba**                              |
+|--------------|----------------------------------------------------|
+| Usuario      | `"UsuarioEjemplo"`, `null`, `"CadenaMuyLarga"`, `""` |
+| criterio     | `"CriterioEjemplo"`, `null`, `"CadenaMuyLarga"`, `""` |
+| solicitud    | `"SolicitudEjemplo"`, `null`, `"CadenaMuyLarga"`, `""` |
+
+_Clase "DAO_InformeCalidad"_
+| **Atributo**       | **Valores de Prueba**                          |
+|--------------------|-----------------------------------------------|
+| listainformes      | Lista válida, Lista vacía (`[]`), `null`      |
+| listaSolicitudes   | Lista válida, Lista vacía (`[]`), `null`      |  
+
+
+Cobertura elegida Para esta prueba hemos elegido una cobertura pair-wise donde únicamente realizamos nueve iteraciones.
+
+
+**Casos de prueba**  
+_Clase "Calidad"_
+| **Usuario**      | **criterio**      | **solicitud**      |
+|------------------|-------------------|--------------------|
+| UsuarioEjemplo   | CriterioEjemplo  | SolicitudEjemplo   |
+| UsuarioEjemplo   | null             | CadenaMuyLarga     |
+| UsuarioEjemplo   | ""               | null               |
+| null             | CriterioEjemplo  | null               |
+| null             | null             | SolicitudEjemplo   |
+| ""               | CriterioEjemplo  | CadenaMuyLarga     |
+| ""               | ""               | SolicitudEjemplo   |
+| CadenaMuyLarga   | CriterioEjemplo  | ""                 |
+| CadenaMuyLarga   | null             | SolicitudEjemplo   |
+| CadenaMuyLarga   | ""               | null               |
+
+
+_Clase "DAO_InformeCalidad"_
+| **listainformes**         | **listaSolicitudes**   |
+|---------------------------|------------------------|
+| Lista válida              | Lista válida          |
+| Lista válida              | []                    |
+| Lista válida              | null                  |
+| []                        | Lista válida          |
+| []                        | []                    |
+| []                        | null                  |
+| null                      | Lista válida          |
+| null                      | []                    |
+| null                      | null                  |
+
