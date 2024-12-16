@@ -32,6 +32,11 @@ El Plan de Uso de Diseño (PUD) del proyecto fue actualizado con el objetivo de 
 2. Optimización de Recursos: La simultaneidad en las fases GF4-GF9 asegura que los recursos disponibles se utilicen de manera constante y eficiente, evitando periodos de inactividad. 
 
 ## Semana 5
-* Acabadas las iteraciones [4](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Iteración-4)/[5](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Iteración-5)/[6](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Iteración-6)
+* Acabadas las iteraciones [[4](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Iteración-4),[5](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Iteración-5),[6](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Iteración-6)]
 * Comenzadas las iteraciones finales 7/8/9   
+
+## Semana 6
+* Acabadas las iteraciones [[7](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Iteración-7),[8](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Iteración-8),[9](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Iteración-9)]. Con ella queda como finalizado el PUD del proyecto.
+* Acabado el proceso de Autoevaluación del Grupo.
+* Enlazados los repositorios de los problemas de Testing.
 
