@@ -3,7 +3,13 @@
 
  # Autoevaluación como grupo
 
- # Autoevaluación personal
+ # Autoevaluación personal  
+  * Jun Hao Lin -> He aprendido en la asignatura a trabajar más en grupo, y a organizarme mejor para tener hecho las cosas que hemos propuesto antes de las 
+    fechas propuestas, además de haber aprendido a usar el GitHub, y a usar un poco el Maven en Eclipse.  
+    [Nota esperada -> 9]
+  * Pablo Jiménez Parada -> Esta practica me ha servido para mejora mi organización de cara a proyectos de largo desarrollo, repartiendo las cargas de trabajo de forma equilibrada y sin ir postponiendo las obligaciones, también me sirvió para familiarizarme con el entorno de GIT y el funcionamiento del Testing. Pero principalmente me sirvió para tener mi primer contacto con procesos de desarrollo de dimensiones como la del trabajo, preparándome un poco mas para este tipo de Proyectos.
+  [Nota esperada -> 7,5]
+ 
 
  # Evaluación de la asignatura
 
