@@ -10,6 +10,8 @@
 
 ## [PLANIFICACIÓN DEL PUD](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Planificación-del-PUD)
 
+## [AUTOEVALUACION](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Autoevaluación)  
+
 ## [VERSIONADO DEL PROYECTO](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Versionado-del-proyecto)
 
 ## Repositorios Testing
