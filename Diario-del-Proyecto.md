@@ -42,7 +42,7 @@ El Plan de Uso de Diseño (PUD) del proyecto fue actualizado con el objetivo de 
 
 ## Semana 7
 * Acabadas las iteraciones [[7](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Iteración-7),[8](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Iteración-8),[9](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Iteración-9)]. Con ella queda como finalizado el PUD del proyecto.  
-**Fecha** 11 de diciembre de 2024
+**Fecha** 11 de diciembre de 2024.
 * Acabado el proceso de Autoevaluación del Grupo.
 * Enlazados los repositorios de los problemas de Testing.
 
