@@ -1,5 +1,5 @@
 
-# [Diario del Proyecto](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Diario-del-Proyecto)
+## [Diario del Proyecto](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Diario-del-Proyecto)
 
 
 ## [ACTAS DE REUNIONES](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Actas)  
