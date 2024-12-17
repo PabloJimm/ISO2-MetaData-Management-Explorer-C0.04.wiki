@@ -14,3 +14,6 @@
  # Evaluación de la asignatura
 
  # Listado de consejos para los alumnos del año que viene
+ Para los futuros alumnos de la asignatura hemos realizado una lista de consejos útiles para el desarrollo de la practica: 
+1. Tened hechas las tareas que se han propuesto para que no se haga bola y luego no les dé tiempo a hacer todo.
+2. No dudéis en preguntarle dudas a vuestro profesor, al principio de la practica vais a estar muy perdidos y va a parecer mas complicada de lo que es.
