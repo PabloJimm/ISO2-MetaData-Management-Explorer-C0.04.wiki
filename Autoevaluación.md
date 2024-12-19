@@ -36,5 +36,5 @@ El primer Dúo se encargo de los Requisitos (que al mapearse como mencione previ
 2. No dudéis en preguntarle dudas a vuestro profesor, al principio de la practica vais a estar muy perdidos y va a parecer mas complicada de lo que es.
 3. Mi consejo sería que todos intenten ir al día y seguir toda la planificación hecha, porque al final puede ser complicado sacarlo todo adelante.
 4. El consejo que daría es a tomarse enserio la parte de llevar una buena planificación y no dejar todo para el ultimo momento.
-5.  Como consejo recomendaría llevar el trabajo al día que no es posible intentar acabarlo en una noche
-6. 
+5. Repartid bien las tareas desde el principio. Aseguraos de que cada uno sepa qué tiene que hacer y cuándo.
+6. Hablad entre vosotros. Si algo no queda claro, es mejor preguntar que quedarse atascado.
