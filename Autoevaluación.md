@@ -1,7 +1,13 @@
  # Diario del Proyecto
  Debido a la importancia que consideramos que tenia el diario decidimos implementarlo en su propia pagina **[Diario del Proyecto](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Diario-del-Proyecto)**, en esta se informa de los avances semanales del proyecto y de cambios en el planteamiento de este.
 
- # Autoevaluación como grupo
+ # Autoevaluación como grupo 
+ Consideramos que la nota que merecemos como grupo es un 8, consideramos que nuestra organización durante el desarrollo de este proyecto ha sido solida y correcta durante todas las iteraciones de este, pondremos como ejemplo el desarrollo del requisito funcional 1, debido a que el mapeo de requisitos y casos de uso es de 1:1, este requisito corresponde a la [Iteración 1](https://github.com/PabloJimm/ISO2-MetaData-Management-Explorer-C0.04/wiki/Iteración-1). El proceso de trabajo de esta iteración (la que consideramos que contenía el requisito mas importante) fue repartido en dúos, cada dúo realizaba dos etapas de la iteración (excepto el ultimo que únicamente realizaba el Testing).  
+El primer Dúo se encargo de los Requisitos (que al mapearse como mencione previamente, consistía únicamente en indicar que requisito estábamos desarrollando) y del Análisis, la siguiente pareja realizaba el Diseño y la implementación (debían subir su código "desarrollado" a la ramas correspondientes) y por ultimo se encargan del Testing (también subiéndolo a sus respectivas ramas).  
+¿Qué decisiones tomamos para el desarrollo de la Iteraciones?:  
+* El desarrollo de los requisitos tanto de Cliente como de Servidor decidimos realizarlo a la par, en grupos funcionales que contenían los requisitos que estaban relacionados entre Cliente-Servidor. 
+* El Testing decidió subirse también a la rama de la implementación, no crear una rama especifica para este, esto era para seguir el sistema que tenia Maven en Eclipse y para llevar un mayor control de las ramas.
+* Las etapas se rotaban cada tres iteraciones, de esa forma todos realizamos al menos una vez cada una de estas etapas.
 
  # Autoevaluación personal  
   * Jun Hao Lin -> He aprendido en la asignatura a trabajar más en grupo, y a organizarme mejor para tener hecho las cosas que hemos propuesto antes de las 
@@ -30,4 +36,5 @@
 2. No dudéis en preguntarle dudas a vuestro profesor, al principio de la practica vais a estar muy perdidos y va a parecer mas complicada de lo que es.
 3. Mi consejo sería que todos intenten ir al día y seguir toda la planificación hecha, porque al final puede ser complicado sacarlo todo adelante.
 4. El consejo que daría es a tomarse enserio la parte de llevar una buena planificación y no dejar todo para el ultimo momento.
-5. 
+5.  Como consejo recomendaría llevar el trabajo al día que no es posible intentar acabarlo en una noche
+6. 
