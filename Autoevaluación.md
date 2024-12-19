@@ -16,7 +16,7 @@
 * George Felician Soldubanu -> A lo largo del curso he mejorado mucho en varios aspectos:  
    + He aprendido a colaborar mejor con mis compañeros y a organizarme para que todo funcione bien en equipo.  
    + Ahora me esfuerzo más en planificar las tareas y cumplir con las fechas que nos proponemos, lo que me ha ayudado a evitar dejar todo para el último momento.  
-- He aprendido a usar Git y también he dado mis primeros pasos con software como Maven, JUnit, JaCoCo, etc. Aprender otras tecnologías siempre es muy útil e interesante.  
+   + He aprendido a usar Git y también he dado mis primeros pasos con software como Maven, JUnit, JaCoCo, etc. Aprender otras tecnologías siempre es muy útil e interesante.  
  [Nota esperada -> 8] 
 
 
