@@ -29,7 +29,10 @@ El primer Dúo se encargo de los Requisitos (que al mapearse como mencione previ
  
 
  # Evaluación de la asignatura
-
+Como grupo, creemos que esta asignatura ha sido muy útil e interesante. Nos ha permitido aprender y trabajar con un modelo de desarrollo basado en PUD, algo que nos acerca mucho a cómo se trabaja en proyectos reales de software.
+Lo que más nos ha gustado ha sido el formato de las prácticas. Cada semana se añadían nuevas tareas o funcionalidades, lo que nos ayudó a mantenernos organizados y a trabajar poco a poco sin agobiarnos. También valoramos mucho la importancia que se dio al uso de Git, ya que nos permitió practicar con una herramienta clave para el desarrollo en equipo.
+No hay nada que no nos haya gustado de la asignatura. Todo ha estado muy bien planteado y nos ha servido para aprender mucho.
+En general, estamos muy contentos con lo que hemos aprendido y sentimos que esta asignatura nos ha preparado mejor para proyectos más grandes en el futuro.
  # Listado de consejos para los alumnos del año que viene
  Para los futuros alumnos de la asignatura hemos realizado una lista de consejos útiles para el desarrollo de la practica: 
 1. Tened hechas las tareas que se han propuesto para que no se haga bola y luego no les dé tiempo a hacer todo.
